@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HKPYD2CHJ4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-HKPYD2CHJ4');
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tabla de titanio Vanotium — la tabla que uso desde que tengo hijos</title>
@@ -380,6 +389,17 @@ footer .marca{font-family:'Playfair Display',serif;font-size:19px;letter-spacing
   new IntersectionObserver(function(es){
     sticky.classList.toggle('on', !es[0].isIntersecting);
   },{threshold:0}).observe(hero);
+
+  document.querySelectorAll('[data-cta]').forEach(function(el){
+    el.addEventListener('click', function(){
+      if(typeof gtag === 'function'){
+        gtag('event', 'click_seller_link', {
+          page_path: location.pathname,
+          cta_label: el.textContent.trim()
+        });
+      }
+    });
+  });
 })();
 </script>
 </body>
