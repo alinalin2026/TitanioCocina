@@ -360,7 +360,7 @@ footer .marca{font-family:'Playfair Display',serif;font-size:19px;letter-spacing
       <div class="gar"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5 6.2 12 13 4.5" stroke="#C0A164" stroke-width="1.6"/></svg><div><b>Envío en 5–7 días</b>Con seguimiento hasta tu puerta.</div></div>
       <div class="gar"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8.5 6.2 12 13 4.5" stroke="#C0A164" stroke-width="1.6"/></svg><div><b>Pack de 2 y 3 tablas</b>Carne, verdura y pan, cada una en la suya.</div></div>
     </div>
-    <a class="cta" href="https://afflat3d2.com/trk/lnk/8613E3A5-B445-46B2-BA81-CD563CDBA746/?o=32482&amp;c=918277&amp;a=798445&amp;k=3E4BD68C2D6D53166E9E824DFEE5E678&amp;l=38251&amp;s1=tc1" target="_blank" rel="sponsored noopener" data-cta>Ver el descuento del 70%</a>
+    <a class="cta" href="/vanotium-oferta/?src=tc1" data-cta>Ver el descuento del 70%</a>
     <div class="cta-sub" style="color:#8A8073">El precio vuelve a subir cuando termina la promoción.</div>
     <div class="cta-sub" style="margin-top:4px">Pedir en la web oficial de Vanotium →</div>
   </div>
@@ -374,7 +374,7 @@ footer .marca{font-family:'Playfair Display',serif;font-size:19px;letter-spacing
 
 <div class="sticky" id="sticky">
   <div class="precio">Oferta<b>-70%</b></div>
-  <a class="cta" href="https://afflat3d2.com/trk/lnk/8613E3A5-B445-46B2-BA81-CD563CDBA746/?o=32482&amp;c=918277&amp;a=798445&amp;k=3E4BD68C2D6D53166E9E824DFEE5E678&amp;l=38251&amp;s1=tc1" target="_blank" rel="sponsored noopener" data-cta>Quiero la mía</a>
+  <a class="cta" href="/vanotium-oferta/?src=tc1" data-cta>Quiero la mía</a>
 </div>
 
 <script>
@@ -392,9 +392,10 @@ footer .marca{font-family:'Playfair Display',serif;font-size:19px;letter-spacing
   document.querySelectorAll('[data-cta]').forEach(function(el){
     el.addEventListener('click', function(){
       if(typeof gtag === 'function'){
-        gtag('event', 'click_seller_link', {
+        gtag('event', 'click_to_oferta', {
           page_path: location.pathname,
-          cta_label: el.textContent.trim()
+          cta_label: el.textContent.trim(),
+          source: 'tc1'
         });
       }
     });
